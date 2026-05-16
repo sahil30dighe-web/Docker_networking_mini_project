@@ -82,6 +82,8 @@ mysql:8
 
 ```bash
 cd app
+```
+```bash
 
 docker build -t two-tier-node-app .
 ```
